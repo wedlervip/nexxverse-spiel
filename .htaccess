@@ -1,0 +1,4 @@
+# NexxVerse Spiel - gilt nur fuer diesen Ordner
+DirectoryIndex index.html
+RedirectMatch 404 /\.git
+RedirectMatch 404 /README\.md$
