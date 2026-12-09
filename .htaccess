@@ -1,11 +1,4 @@
 # NexxVerse Spiel - gilt nur fuer diesen Ordner
 DirectoryIndex index.html
-DirectorySlash Off
-RewriteEngine On
-RewriteCond %{HTTP_HOST} ^nexxverse\.de$ [NC]
-RewriteCond %{THE_REQUEST} \s/(nexxverse-site/)?spiel[\s?] [NC]
-RewriteRule ^$ https://nexxverse.de/spiel/ [R=301,L]
-RewriteCond %{THE_REQUEST} \s/[^\s?]*spiel[\s?] [NC]
-RewriteRule ^$ %{REQUEST_URI}/ [R=301,L]
 RedirectMatch 404 /\.git
 RedirectMatch 404 /README\.md$
